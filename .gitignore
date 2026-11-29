@@ -1,0 +1,9 @@
+# 本地/会话数据，不纳入版本控制
+.workbuddy/
+
+# 与游戏无关的运维脚本，单独管理
+create-vcn-osaka.sh
+
+# 系统与编辑器
+.DS_Store
+*.swp
